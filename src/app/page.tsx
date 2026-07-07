@@ -153,7 +153,7 @@ export default function Home() {
               </ImageLightbox>
 
               <ul className="mt-6 flex flex-col gap-2 text-sm text-zinc-400 list-disc pl-4 marker:text-zinc-700">
-                <li>Final Year Student specializing in Software Development, System Analysis, and Digital Product Development.</li>
+                <li>Fresh Graduate specializing in Software Development, System Analysis, and Digital Product Development.</li>
                 <li>Vice Chairman of KOMATIK UGM (Led 100+ members).</li>
                 <li>Led Digital Village Transformation via KKN Community Development Program.</li>
               </ul>

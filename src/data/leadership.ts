@@ -68,7 +68,7 @@ export const leadershipData: LeadershipActivity[] = [
     slug: "kkn",
     title: "Staff Divisi DDD (Desain, Dekorasi, Dokumentasi)",
     organization: "KKN-PPM UGM (Digital Village Development)",
-    year: "2024",
+    year: "2025",
     overview: "Led the digital transformation initiatives for Kelurahan Limba U Dua and Padebuolo, focusing on public information accessibility, local MSME empowerment, and digital literacy.",
     responsibilities: [
       "Developed comprehensive digital profiles and CMS platforms for village administrations.",
